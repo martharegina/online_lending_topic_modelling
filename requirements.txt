@@ -1,0 +1,14 @@
+ertopic
+sentence-transformers
+umap-learn
+hdbscan
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+nltk
+Sastrawi
+wordcloud
+openpyxl

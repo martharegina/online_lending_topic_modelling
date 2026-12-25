@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pkl
+*.joblib
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+
+# Environment variables
+.env
+
+# Raw and intermediate data
+data/raw/
+data/interim/
+data/processed/
+
+# OS files
+.DS_Store
+Thumbs.db
